@@ -41,7 +41,6 @@ setuptools.setup(
         "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
         "Operating System :: POSIX :: Linux",
         # .github/workflows/python.yml
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
@@ -49,7 +48,7 @@ setuptools.setup(
     ],
     # >=3.9 for type hinting generics (PEP585)
     # >=3.10 union types as X | Y (PEP604)
-    python_requires=">=3.10",
+    python_requires=">=3.11",  # python<3.11 untested
     install_requires=[],
     tests_require=["pytest"],
 )

@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - declare compatibility with `python3.11`, `python3.12` & `python3.13`
 
 ### Removed
-- compatibility with `python3.5`, `python3.6`, `python3.7`, `python3.8` & `python3.9`
+- compatibility with `python3.5`, `python3.6`, `python3.7`, `python3.8`,
+  `python3.9` & `python3.10`
 
 ## [1.1.0] - 2020-11-28
 ## Added
