@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
-- declare compatibility with `python3.11`, `python3.12` & `python3.13`
+- declare compatibility with `python3.11`, `python3.12`, `python3.13` & `python3.14`
 
 ### Removed
 - compatibility with `python3.5`, `python3.6`, `python3.7`, `python3.8`,
